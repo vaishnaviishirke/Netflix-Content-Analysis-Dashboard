@@ -15,7 +15,6 @@ content trends by type, release year, and country.
 ## Tools Used
 Power BI Desktop
 
-## Screenshots
-📊 Dashboard Overview
+
  
 
